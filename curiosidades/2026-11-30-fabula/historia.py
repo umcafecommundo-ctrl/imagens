@@ -263,7 +263,7 @@ def s0(f):
     pessoa_chuva(c, 1250, 1800, ADU, f, GENTE[3], nuvem=smooth(ramp(f, tr - 30, tr + 6)), seed=6, expr='preocupado', look=0)
     pessoa(c, 1850, 1790, KID, f, KID1, seed=7, walk=1, expr='sorriso', look=-.75)
     k = smooth(ramp(f, tr - 20, tr + 20))
-    return c, cam(lerp(V(900, 1104), V(1250, 1200), k), lerp(V(1300, 1200), V(1100, 1050), k), lerp(1.15, 1.45, k) * (1 + .0006 * g), lerp(1.0, 1.25, k)), 'vivo'
+    return c, cam(lerp(V(900, 1104), V(1250, 1200), k), lerp(V(1300, 1120), V(1100, 1050), k), lerp(1.15, 1.45, k) * (1 + .0006 * g), lerp(1.0, 1.25, k)), 'vivo'
 
 
 def s1(f):
@@ -271,13 +271,13 @@ def s1(f):
     c = rua_fab(f, scroll=f * 3, luz='dia')
     if f < so:
         pessoa_chuva(c, 1104, 1800, ADU, f, GENTE[0], nuvem=back(ramp(f, nz, nz + 12)), seed=8, expr='preocupado' if f >= nz else 'neutro', look=0, gesto='ombros' if f >= nz + 10 else None)
-        return c, cam(1104, V(1150, 1100), zf(1.5, f), zf(1.3, f)), 'vivo'
+        return c, cam(1104, V(1150, 1080), zf(1.5, f), zf(1.1, f)), 'vivo'
     g = f - so
     for i, (x, cr_) in enumerate(((350, GENTE[1]), (750, KID1), (1500, GENTE[4]), (1900, GENTE[2]))):
         pessoa(c, x, 1790, KID if cr_ is KID1 else ADU, f, cr_, seed=9 + i, expr='sorriso', look=.5 if i < 2 else -.5, gesto='acena' if i == 2 else None, walk=1 if i % 2 else 0)
     pessoa_chuva(c, 1104, 1800, ADU, f, GENTE[0], seed=8, expr='preocupado', look=0)
     k = smooth(ramp(g, 0, 30))
-    return c, cam(1104, lerp(V(1150, 1100), V(1250, 1200), k), lerp(1.5, 1.0, k) * (1 + .0008 * g), lerp(1.3, 1.0, k) * (1 + .0006 * g)), 'vivo'
+    return c, cam(1104, lerp(V(1150, 1080), V(1250, 1120), k), lerp(1.5, 1.0, k) * (1 + .0008 * g), lerp(1.1, 1.0, k) * (1 + .0006 * g)), 'vivo'
 
 
 def s2(f):
@@ -286,7 +286,7 @@ def s2(f):
     if f < gc:
         pessoa_chuva(c, 700, 1800, ADU, f, GENTE[3], seed=6, expr='preocupado', look=.5)
         pessoa_chuva(c, 1550, 1790, KID, f, KID2, seed=11, expr='preocupado', look=-.5)
-        return c, cam(lerp(V(800, 1104), V(1300, 1104), smooth(ramp(f, 0, gc))), V(1250, 1150), zf(1.25, f), zf(1.05, f)), 'vivo'
+        return c, cam(lerp(V(800, 1104), V(1300, 1104), smooth(ramp(f, 0, gc))), V(1250, 1080), zf(1.25, f), zf(1.05, f)), 'vivo'
     # todo mundo com guarda-chuva fechado na mão; um abre pra quem precisa
     g = f - gc
     cores_gc = ('#e0473a', '#4d79b3', '#5aa36f')
@@ -341,7 +341,7 @@ def s3(f):
     chuva(c, 1104 - 200, 1104 + 200, 1790 - KID - 200, 1790, f - nu, 1.0 * ramp(f, nu + 8, nu + 14), 3)
     k = smooth(ramp(f, pv - 6, pv + 14)); k2 = smooth(ramp(f, nu - 4, nu + 14))
     z = lerp(lerp(1.2, 2.2, k), 1.5, k2)
-    return c, cam(1104, lerp(lerp(V(1250, 1200), 1400, k), V(1250, 1150), k2), z * (1 + .001 * f), lerp(lerp(1.0, 1.8, k), 1.3, k2)), 'vivo'
+    return c, cam(1104, lerp(lerp(V(1250, 1200), 1400, k), V(1250, 1080), k2), z * (1 + .001 * f), lerp(lerp(1.0, 1.8, k), 1.3, k2)), 'vivo'
 
 
 def s4(f):
