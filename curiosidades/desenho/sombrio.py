@@ -156,6 +156,13 @@ def interrog(im, x, y, f, s):
 IRIS, IRIS_D = hexc('#4f8fb8'), hexc('#3c7aa3')   # íris azul viva (antes cinza apagado)
 
 
+# barba (29/11/2026, pedido do Luis: a antiga passava por cima da boca): faixa na mandíbula com a borda de dentro ABAIXO da boca
+# (a boca vai até y≈448) e bigode acima da boca (y≈380-394), no desenho de 600x1000 (cabeça com centro em 300,300).
+BARBA_PTS = [(142, 300), (150, 390), (190, 448), (250, 474), (350, 474), (410, 448), (450, 390), (458, 300),
+             (432, 330), (418, 404), (380, 448), (330, 462), (270, 462), (220, 448), (182, 404), (168, 330)]
+BIGODE_PTS = [(252, 392), (276, 378), (300, 384), (324, 378), (348, 392), (330, 398), (300, 392), (270, 398)]
+
+
 def menino(phase=0.0, walk=0.0, expr='neutro', look=0.0, blink=0, tilt=0.0, pele='#e6c8ad', cabelo='#26241f',
            penteado='curto', roupa='#7b7863', calca='#2d2f32', oculos=False, barba=False, velho=False, boca=0, braco_e=None, braco_d=None):
     """pessoa de olhos grandes (estilo MISTÉRIO), 600x1000, pés em y≈975. walk 0..1 = caminhada; phase = fase.
@@ -208,8 +215,9 @@ def menino(phase=0.0, walk=0.0, expr='neutro', look=0.0, blink=0, tilt=0.0, pele
     if penteado == 'coque': p.shape(ell_pts(300, 128, 62, 50, 24), CABELO, None, 6, 0)
     if velho:
         for side in (-1, 1): p.arc(300 + side * 112, 365, 22, 14, 200, 340, 4, PELED)
-    if barba:
-        p.shape([(170, 360), (190, 450), (250, 470), (350, 470), (410, 450), (430, 360), (380, 420), (220, 420)], CABELO, None, 5, 0)
+    if barba:   # 29/11/2026 (pedido do Luis): barba só na mandíbula, abaixo da boca, + bigode acima da boca (a boca fica livre)
+        p.shape(BARBA_PTS, CABELO, None, 5, 0)
+        p.shape(BIGODE_PTS, CABELO, None, 4, 0)
     # olhos grandes e ACORDADOS (24/11/2026: sem olheiras, íris viva, sobrancelha que mostra a emoção)
     for i, ex in enumerate((238, 362)):
         ey = 318
@@ -570,8 +578,9 @@ def rosto(expr='neutro', look=0.0, blink=0, pele='#e6c8ad', cabelo='#26241f', pe
     else:
         p.shape(TP(hair), CAB, None, 8, 0)
     if penteado == 'coque': p.shape([T(x, y) for x, y in ell_pts(300, 128, 62, 50, 24)], CAB, None, 8, 0)
-    if barba:
-        p.shape(TP([(170, 360), (190, 450), (250, 470), (350, 470), (410, 450), (430, 360), (380, 420), (220, 420)]), CAB, None, 7, 0)
+    if barba:   # 29/11/2026: barba na mandíbula + bigode; a boca fica livre
+        p.shape(TP(BARBA_PTS), CAB, None, 7, 0)
+        p.shape(TP(BIGODE_PTS), CAB, None, 6, 0)
     # bochechas
     if expr in ('sorriso', 'medo'):
         for ex in (215, 385): p.dot(*T(ex, 385), 34, hexc('#f0a3a0'))

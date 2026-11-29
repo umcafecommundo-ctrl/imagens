@@ -1,4 +1,4 @@
-# ROTINA do Anima Futebol (versão 21/11/2026 — mudanças pedidas pelo Luis)
+# ROTINA do Anima Futebol (versão 29/11/2026 — animação no Remotion; mudanças pedidas pelo Luis)
 
 Página "Anima Futebol": @anima.futebol no Instagram e no TikTok, canal "Anima Futebol" no YouTube. Tudo em português do Brasil.
 Publicação AUTOMÁTICA pelo Metricool (brandId/blogId "7958170", timezone "America/Sao_Paulo", autoPublish true), sem aprovação
@@ -103,9 +103,15 @@ se já existe post desse slot numa rede, não duplique. Se o tipo é PÓS-JOGO e
 2 fontes), espere com `sleep 300` e confira de novo (até 45 min); se ainda não acabou, faça a notícia mais forte do momento e avise.
 
 ### 2. Repositório e voz
-Veja "Repositório" abaixo. `pip install --break-system-packages edge-tts pillow numpy`. Leia INTEIRO `curiosidades/desenho/LEIA.md`,
-`curiosidades/desenho/futebol.py`, `curiosidades/desenho/futebol2.py`, `curiosidades/desenho/futebol3.py` (cenários novos) e o
-post de exemplo `futebol/2026-11-20-07h/historia.py` (ponto de partida).
+Veja "Repositório" abaixo. `pip install --break-system-packages edge-tts pillow numpy` e `npm ci --prefix remotion` (Remotion, ~15 s).
+**DESDE 29/11/2026 A ANIMAÇÃO É FEITA NO REMOTION (pedido do Luis)**: leia INTEIRO `remotion/LEIA.md` e o exemplo
+`remotion/exemplos/futebol-especial-tetra/` (historia.py + cenas.jsx; ponto de partida). As regras de roteiro e visual desta ROTINA
+continuam valendo; os nomes de funções Python citados nelas têm equivalente no kit Remotion: put_close = `<Close>`, estadio2 = `<Estadio>`,
+telao/telao_txt = `<Telao>`/`<TelaoTexto>`, prancheta/pino/seta = `<Prancheta>`/`<Pino>`/`<Seta>`, coletiva/mesa_coletiva = `<Coletiva>`/`<Mesa>`,
+vestiario = `<Vestiario>`, conta_bg/numero_gigante = `<ContaBg>`/`<TextoPalco>`, put_placa = `<Placa>`, put_atleta = `<Atleta>`,
+put_gol2/put_goleiro = `<Gol>`/`<Goleiro>`, num/destaque = `<TextoPalco>`/`<Texto>`, trofeu = `<Trofeu>`, confete = `<Confete>`, calendario = `<Calendario>`.
+O motor antigo (`curiosidades/desenho/LEIA.md`, futebol.py/futebol2.py/futebol3.py, `futebol/2026-11-20-07h/historia.py`) fica só como RESERVA
+(se o Remotion falhar 2 vezes: faça do jeito antigo e avise o Luis com PushNotification).
 
 ### 3. Pesquisa e checagem de fatos (OBRIGATÓRIA — pedido do Luis em 20/11/2026)
 a) Leia `futebol/temas.txt` e liste para você os assuntos dos últimos 7 dias; leia `futebol/series.txt`.
@@ -121,8 +127,11 @@ e) RESERVA: fetch+rebase, releia `futebol/temas.txt` (outro post pode ter reserv
    ("futebol: reserva <HHhMM>") e push na hora (até 3 tentativas).
 
 ### 4. Desenho (identidade visual + mudanças de 20/11/2026)
-Pasta `P=futebol/<AAAA-MM-DD>-<HHhMM>` (ex.: futebol/2026-11-21-18h50). Copie `futebol/2026-11-20-07h/historia.py` e REESCREVA tudo
-(`from kit import *; import kit; from futebol import *; from futebol2 import *; from futebol3 import *`). Fontes no comentário do topo.
+Pasta `P=futebol/<AAAA-MM-DD>-<HHhMM>` (ex.: futebol/2026-11-21-18h50). **REMOTION (29/11/2026)**: copie
+`remotion/exemplos/futebol-especial-tetra/historia.py` e `cenas.jsx` para `$P/` e REESCREVA tudo: historia.py = só texto e áudio (LINES,
+CAPTXT, FALA_TIKTOK, CTA_TEXTO, CTA_PALAVRA, SELO, SELO_CORES, MUSICA = False, SFX, CHECK; tire LEGENDA = 'palavra', TRILHA, MUSICA = True
+e CHAVES do exemplo, que é um especial; o padrão do futebol é a legenda 'frase'); cenas.jsx = 1 cena por frase com o kit (`from '../kit'`).
+Fontes no comentário do topo do historia.py.
 
 **MUDANÇAS DE 24/11/2026 (pedido do Luis: vídeos travando em 300-500 views e "cara de sono"; valem acima das regras abaixo):**
 - ROSTO ACORDADO (sombrio.py já corrigido): sem olheiras, íris azul viva, sobrancelhas altas, neutro com leve sorriso de canto.
@@ -204,14 +213,16 @@ Pasta `P=futebol/<AAAA-MM-DD>-<HHhMM>` (ex.: futebol/2026-11-21-18h50). Copie `f
    Exemplo de SFX: `futebol/2026-11-20-12h/historia.py` (sem torcida de fundo; o de 2026-11-20-07h ainda tem `s.torcida`, não copie essa parte).
 
 Depois: `python3 curiosidades/desenho/motor.py narrar $P` (erro de certificado: `SSL_CERT_FILE=~/.ccr/ca-bundle.crt` antes do
-comando; NoAudioReceived: espere 5 s e tente até 3 vezes) -> confira a duração (20-30 s) -> `motor.py stills $P` e abra
+comando; NoAudioReceived: espere 5 s e tente até 3 vezes) -> confira a duração (20-30 s) -> `node remotion/render.mjs $P stills` e abra
 `$P/conferir_cenas.jpg` com Read. Corrija: mais de 1 texto de efeito ao mesmo tempo, texto pequeno/cortado/sobreposto, placa ou
 jogador fora do quadro, gol grande ou jogador "voando" na frente da trave, bola fora de proporção, legenda cobrindo rosto, cena vazia,
-cenário repetido em mais de 2 cenas, erro de português (até 4 rodadas; `motor.py quadro $P <cena> <quadro>` para 1 quadro grande).
-`motor.py render $P` (timeout 600000 ms) e `motor.py final $P`: os dois vídeos "ok (sem quadro parado ou preto)"; abra
-`$P/conferir_video.jpg`. **video_tiktok.mp4 vai para as 3 redes (Instagram, TikTok e YouTube)**; o video_youtube.mp4 não é usado.
-**CAPA** (21/11/2026): `python3 curiosidades/desenho/motor.py quadro $P 0 3` e `cp $P/quadro.jpg $P/capa.jpg`; abra a capa com Read
-e confira rosto + pergunta legíveis (se não, ajuste a cena 0 e renderize de novo). A capa.jpg vai no commit.
+cenário repetido em mais de 2 cenas, erro de português (até 4 rodadas; `node remotion/render.mjs $P quadro <cena> <quadro>` para
+1 quadro grande; `--sem-prep` quando só mudou o cenas.jsx). Depois `node remotion/render.mjs $P tudo --sem-prep` (timeout 600000 ms):
+gera `capa.jpg` (quadro 3), `video_tiktok.mp4` ("ok (sem quadro parado ou preto)") e `conferir_video.jpg`; abra o conferir_video.jpg.
+**video_tiktok.mp4 vai para as 3 redes (Instagram, TikTok e YouTube)**.
+**CAPA** (21/11/2026): abra `$P/capa.jpg` com Read e confira rosto + pergunta legíveis (se não, ajuste a cena 0 e rode
+`node remotion/render.mjs $P capa --sem-prep`). A capa.jpg vai no commit. (Reserva sem Remotion: `motor.py stills/render/final` e
+`motor.py quadro $P 0 3`, como antes.)
 
 **7) CONFERÊNCIA FINAL DE FATOS** (antes de publicar): releia LINES, CAPTXT, os textos que aparecem na tela (placas, num, telão,
 destaque) e as 3 legendas, frase por frase, contra `$P/fatos.txt`. Qualquer palavra de lance, placar, minuto, autor de gol,
@@ -219,7 +230,7 @@ posição ou pontos que não esteja lá = erro: corrija (e renderize de novo se 
 
 ### 5. Publicar arquivos
 fetch + rebase; em `futebol/temas.txt` troque "(reservado)" da sua linha por "(desenho)"; atualize `futebol/series.txt`.
-`git add futebol curiosidades/desenho/futebol.py` (sem voz/, scenes/, __pycache__); commit (user.name "umcafecommundo",
+`git add futebol remotion/src/kit` (sem voz/, scenes/, __pycache__; se acrescentou time em remotion/src/kit/futebol.jsx, ele vai junto); commit (user.name "umcafecommundo",
 user.email "umcafecommundo@users.noreply.github.com"); fetch + rebase + `git push origin HEAD:main` (até 3 vezes).
 Links fixos: `https://raw.githubusercontent.com/umcafecommundo-ctrl/imagens/<git rev-parse HEAD>/<P>/video_tiktok.mp4` e
 `.../capa.jpg` (confira 200 com `curl -s -o /dev/null -w "%{http_code}"`). Push falhou: espelho

@@ -1,3 +1,17 @@
+# DESDE 29/11/2026: A ANIMAÇÃO É FEITA NO REMOTION (pedido do Luis). VALE ACIMA DE TUDO ABAIXO.
+Leia INTEIRO `remotion/LEIA.md` e o exemplo `remotion/exemplos/fabula-ceu-dos-obrigados/` (historia.py + cenas.jsx; vertical E horizontal).
+As regras de roteiro, personagens (Lipe e família com as MESMAS cores), voz (ElevenLabs Marcio com eleven.py; reserva Antonio), trilha, SFX,
+closes, capa, moral, cartão e publicação deste arquivo continuam valendo. Muda só onde se desenha: a historia.py fica só com texto e áudio
+(LINES, FALA_TIKTOK, CTA_TEXTO, CHAVES, MUSICA/MUSICA_NIVEL/STING, TRILHA, SFX, CHECK; sem SCENES/OVERLAY/CTA_CARD) e as cenas vão para `cenas.jsx`.
+Equivalências: pessoa(..., gesto, boca=boca_fala) = `<Pessoa gesto boca={boca(si, f, ...)}>`; close_fab/cam_close = `<Close>` + `camClose`;
+rua_fab/sala_fab/jantar_fab/quarto_fab/escritorio_fab/quintal_fab = `<Rua>/<Sala>/<Cozinha>/<Quarto>/<Escritorio>/<Quintal>` (+ Escola, Patio, SalaAula);
+sofa_frente/mesa_frente = `<SofaFrente>/<MesaFrente>`; capa_txt = `<Texto>`; selo_txt = `<Selo>`; moral_txt = `<Moral>`; balao = `<Balao>`;
+brilho/poeira_dourada = `<Brilho>/<Poeira>`; put_cachorro = `<Cachorro>`; cta_card = automático (cartão creme com coração, CTA_TEXTO); V(v, h) igual.
+Comandos: narre (eleven.py ou `motor.py narrar`) e depois `node remotion/render.mjs $P stills|quadro|tudo` (vertical) e
+`node remotion/render.mjs $P tudo --h --sem-prep` (horizontal em ${P}-h, sem narrar de novo). Primeiro `npm ci --prefix remotion` (1x por sessão).
+O vídeo já sai pequeno (CRF 23, ~6 MB a cada 10 s): não precisa recomprimir. Reserva: se o Remotion falhar 2 vezes, faça do jeito antigo
+(historia.py com SCENES + motor.py, como em curiosidades/2026-11-29-fabula) e avise o Luis com PushNotification.
+
 # Formato FÁBULA — Curiosidades da IA (desde 27/11/2026, decisão do Luis em 26/11/2026). VALE ACIMA DE TUDO ABAIXO.
 1 vídeo por dia às 11h (TikTok + Reels + YouTube Short com o vertical; YouTube vídeo normal com a versão horizontal).
 Fábulas emocionantes em desenho 2D (traço grosso, cores chapadas e vivas), 3ª pessoa, 120 a 175 s, primeira frase "Nesta cidade, ...".

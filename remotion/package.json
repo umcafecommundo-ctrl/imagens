@@ -1,0 +1,13 @@
+{
+  "name": "anima-remotion",
+  "private": true,
+  "description": "Kit Remotion do Anima Futebol e do Curiosidades da IA (desde 29/11/2026). Uso: node remotion/render.mjs <pasta> tudo",
+  "dependencies": {
+    "@remotion/bundler": "4.0.242",
+    "@remotion/cli": "4.0.242",
+    "@remotion/renderer": "4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242"
+  }
+}
