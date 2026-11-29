@@ -98,3 +98,9 @@
      (1,5 mil) e a parte 2 das 21h (1,4 mil, 1º compartilhamento) rodaram bem; a parte 2 das 12h quase não rodou (180). TikTok 415-521 views.
      Prévia (menos de 48 h) da 1ª FÁBULA, O pote de tempo (27/11, 11h): Instagram 1,5 mil views, 75,9% passou dos 3 s, tempo médio 55 s
      (~42% de ~130 s, o maior tempo absoluto até agora); TikTok 381 views. Comentários/compartilhamentos ainda zerados.
+2026-11-27 | 11h | [FÁBULA] O pote de tempo | instagram | 1505 | 42% (75,8% passou dos 3 s) | 55,2 s / 131 s | 0 (0 compart.)
+2026-11-27 | 11h | [FÁBULA] O pote de tempo | tiktok | 383 | sem dado | sem dado / 131 s | 0 (0 compart.)
+2026-11-27 | 11h | [FÁBULA] O pote de tempo (Short + vídeo normal) | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> abaixo de 60%: vídeo de 2 min, a queda vem no meio (tempo médio 55 s, ainda o maior absoluto). Prévia (<48 h): A casa que encolhia
+     (28/11) IG 1,4 mil, 48,8 s, 71% passou dos 3 s, TikTok 345 + 1 comentário; A loja dos esquecidos (28/11 13h45) IG 1,4 mil, 39,5 s.
+     Compartilhamentos seguem zerados: reforçar a cena da virada antes do 1º minuto e a moral curta.
