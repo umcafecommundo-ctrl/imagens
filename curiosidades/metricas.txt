@@ -104,3 +104,11 @@
   -> abaixo de 60%: vídeo de 2 min, a queda vem no meio (tempo médio 55 s, ainda o maior absoluto). Prévia (<48 h): A casa que encolhia
      (28/11) IG 1,4 mil, 48,8 s, 71% passou dos 3 s, TikTok 345 + 1 comentário; A loja dos esquecidos (28/11 13h45) IG 1,4 mil, 39,5 s.
      Compartilhamentos seguem zerados: reforçar a cena da virada antes do 1º minuto e a moral curta.
+2026-11-28 | 11h | [FÁBULA] A casa que encolhia | instagram | 1429 | 36% (71,1% passou dos 3 s) | 48,8 s / 134 s | 0 (0 compart.)
+2026-11-28 | 11h | [FÁBULA] A casa que encolhia | tiktok | 348 | sem dado | sem dado / 134 s | 1 (0 compart.)
+2026-11-28 | 13h45 | [FÁBULA] A loja dos esquecidos | instagram | 1439 | 32% (69,3% passou dos 3 s) | 39,4 s / 124 s | 0 (0 compart.)
+2026-11-28 | 13h45 | [FÁBULA] A loja dos esquecidos | tiktok | 395 | sem dado | sem dado / 124 s | 0 (0 compart.)
+2026-11-28 | 11h + 13h45 | YouTube (Shorts + vídeos normais) | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> Instagram estável em ~1,4 mil por fábula; tempo médio 39-49 s (32-36% de 2 min). Prévia (<48 h): As palavras que pesam (29/11, voz Marcio)
+     IG 1,6 mil, 45,8 s, 74,3% passou dos 3 s e os 3 PRIMEIROS compartilhamentos; TikTok 434 + 1 comentário. Tema mãe/gentileza com a voz nova
+     foi o melhor até agora: manter Marcio, família próxima (mãe/avós) e a virada antes do 1º minuto.
