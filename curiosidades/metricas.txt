@@ -118,3 +118,8 @@
   -> mãe/gentileza com a voz Marcio segue a melhor: 1,6 mil no IG e os primeiros compartilhamentos (3 IG + 2 TikTok). Prévia (<48 h):
      O guarda-chuva da mãe (30/11) IG 1,5 mil, 52,0 s (maior tempo médio até agora), 77,3% passou dos 3 s, 2 compart.; TikTok 346 + 1 compart.
      Manter família próxima e a virada emocional antes do 1º minuto; 02/12 testa o pai ("A sombra do pai").
+2026-11-30 | 11h | [FÁBULA] O guarda-chuva da mãe | instagram | 1552 | 40% (77,3% passou dos 3 s) | 51,8 s / 128 s | 0 (2 compart.)
+2026-11-30 | 11h | [FÁBULA] O guarda-chuva da mãe | tiktok | 694 | sem dado | sem dado / 129 s | 0 (1 compart.)
+2026-11-30 | 11h | YouTube (Short + vídeo normal) | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> mãe segue no topo: maior tempo médio (51,8 s) e TikTok dobrou (694, recorde da fábula). Prévia (<48 h): Os mil abraços (01/12, avô)
+     IG 1,3 mil, 56,5 s (novo recorde de tempo médio), 76,5% passou dos 3 s; TikTok 378. 03/12 volta para a mãe ("A mãe que ninguém via").

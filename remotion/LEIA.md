@@ -25,6 +25,8 @@ node remotion/render.mjs $P tudo --h   # versão HORIZONTAL 1920x1080 em ${P}-h/
 - `render.mjs` roda sozinho o `curiosidades/desenho/remotion_prep.py` (tempo de cada cena/palavra -> `tempos.json`; voz+efeitos+trilha -> `voz/mix.wav`,
   mesma mixagem do motor antigo, com `SFX(s)`, `TRILHA`, `MUSICA`, `STING`). `--sem-prep` pula essa etapa (use se só mudou cenas.jsx).
 - O render leva ~1 min a cada 12 s de vídeo (80 s ≈ 6-7 min): rode com timeout 600000. O vídeo sai com ~5-6 MB a cada 10 s (CRF 23).
+- Desde 02/12/2026 o render usa 1 aba do Chromium (concorrência 1): com 2 abas saíam quadros soltos com faixas repetidas (céu/parede em tiras),
+  sobretudo em cenas com transparência. Fica ~2x mais lento (2,5 min de vídeo ≈ 30 min): rode em segundo plano. `RENDER_CONC=2` volta ao antigo.
 - Se a voz mudar (LINES), narre de novo. Se só mudou o desenho, `--sem-prep`.
 - O resultado imprime "ok (sem quadro parado ou preto)". `video_tiktok.mp4` é o que vai para as redes (como antes). Não existe mais video_youtube.mp4.
 - **Reserva**: se o Remotion falhar 2 vezes (npm, Chromium, erro de bundle que não se resolve), faça o post do jeito antigo (historia.py com

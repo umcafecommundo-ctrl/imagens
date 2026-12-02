@@ -84,7 +84,8 @@ async function video() {
   const out = path.join(saida, 'video_tiktok.mp4');
   let ult = -1;
   await renderMedia({composition: comp, serveUrl, codec: 'h264', outputLocation: out, inputProps: tempos, browserExecutable, crf: 23, x264Preset: 'medium',
-    audioCodec: 'aac', audioBitrate: '192k', pixelFormat: 'yuv420p', concurrency: Math.max(1, Math.min(4, os.cpus().length)),
+    audioCodec: 'aac', audioBitrate: '192k', pixelFormat: 'yuv420p', concurrency: process.env.RENDER_CONC ? +process.env.RENDER_CONC : 1,   // 1 aba: com 2+ abas o Chromium soltava quadros com faixas repetidas (02-03/12/2026)
+    ...(process.env.RENDER_GL ? {chromiumOptions: {gl: process.env.RENDER_GL}} : {}), ...(process.env.RENDER_RANGE ? {frameRange: process.env.RENDER_RANGE.split('-').map(Number)} : {}),
     onProgress: ({progress}) => { const p = Math.floor(progress * 10); if (p !== ult) { ult = p; console.log(`render ${p * 10}%`); } }});
   const dur = parseFloat(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out]).toString());
   const err = execFileSync('bash', ['-c', `ffmpeg -hide_banner -i "${out}" -vf "freezedetect=n=0.0005:d=0.6,blackdetect" -an -f null - 2>&1 | grep -oE "(freeze_start: [0-9.]+|black_start:[0-9.]+)" || true`]).toString().trim();
