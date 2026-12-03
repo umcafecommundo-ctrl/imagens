@@ -123,3 +123,8 @@
 2026-11-30 | 11h | YouTube (Short + vídeo normal) | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
   -> mãe segue no topo: maior tempo médio (51,8 s) e TikTok dobrou (694, recorde da fábula). Prévia (<48 h): Os mil abraços (01/12, avô)
      IG 1,3 mil, 56,5 s (novo recorde de tempo médio), 76,5% passou dos 3 s; TikTok 378. 03/12 volta para a mãe ("A mãe que ninguém via").
+2026-12-01 | 11h | [FÁBULA] Os mil abraços | instagram | 1310 | 41% (76,5% passou dos 3 s) | 56,5 s / 139 s | 0 (0 compart.)
+2026-12-01 | 11h | [FÁBULA] Os mil abraços | tiktok | 380 | sem dado | sem dado / 140 s | 0 (0 compart.)
+2026-12-01 | 11h | YouTube (Short + vídeo normal) | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> avô: recorde de tempo médio no IG (56,5 s) mas sem compartilhamentos; TikTok estável (~380). Prévia (<48 h): A sombra do pai (02/12)
+     IG 1,3 mil, 47,4 s, 74,3% passou dos 3 s; TikTok 111. Mãe segue a melhor para compartilhar; 04/12 testa irmãos ("O fio entre irmãos").
