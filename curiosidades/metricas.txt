@@ -128,3 +128,8 @@
 2026-12-01 | 11h | YouTube (Short + vídeo normal) | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
   -> avô: recorde de tempo médio no IG (56,5 s) mas sem compartilhamentos; TikTok estável (~380). Prévia (<48 h): A sombra do pai (02/12)
      IG 1,3 mil, 47,4 s, 74,3% passou dos 3 s; TikTok 111. Mãe segue a melhor para compartilhar; 04/12 testa irmãos ("O fio entre irmãos").
+2026-12-02 | 11h | [FÁBULA] A sombra do pai | instagram | 1302 | 33% (74,3% passou dos 3 s) | 47,4 s / 142 s | 0 (0 compart.)
+2026-12-02 | 11h | [FÁBULA] A sombra do pai | tiktok | 111 | sem dado | sem dado / 144 s | 0 (0 compart.)
+2026-12-02 | 11h | YouTube (Short + vídeo normal) | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> pai: o mais fraco da fase fábula (TikTok 111, sem compartilhamentos). Prévia (<48 h): A mãe que ninguém via (03/12) IG 1,6 mil,
+     56,3 s (empata o recorde), 77,8% passou dos 3 s, 1 compart.; TikTok 409. Mãe segue a melhor; 05/12 testa amizade/autoestima ("Do tamanho que a gente sente").
