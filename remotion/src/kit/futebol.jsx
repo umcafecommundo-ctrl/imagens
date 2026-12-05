@@ -21,6 +21,7 @@ export const TIMES = {
   ESTUDIANTES: {cores: ['#d4282c', '#ffffff', '#ffffff'], faixa: 'v'}, 'RIVER PLATE': {cores: ['#ffffff', '#d4282c', '#111111'], faixa: null},
   'BOCA JUNIORS': {cores: ['#1d3f8a', '#f4c430', '#1d3f8a'], faixa: 'h'}, CHILE: {cores: ['#d52b1e', '#0039a6', '#ffffff'], faixa: null}, MARROCOS: {cores: ['#c1272d', '#006233', '#c1272d'], faixa: null}, BRASIL: {cores: ['#f6d32d', '#1a7a3c', '#1d4fa8'], faixa: null},
   JAPÃO: {cores: ['#1d3f8a', '#ffffff', '#1d3f8a'], faixa: null},
+  CHELSEA: {cores: ['#034694', '#ffffff', '#034694'], faixa: null}, LIVERPOOL: {cores: ['#c8102e', '#c8102e', '#c8102e'], faixa: null},
   'REAL MADRID': {cores: ['#ffffff', '#c9a227', '#ffffff'], faixa: null}, BARCELONA: {cores: ['#a3133a', '#1d3f8a', '#1d3f8a'], faixa: 'v'},
   PSG: {cores: ['#1d2f5e', '#d4282c', '#1d2f5e'], faixa: null}, MILAN: {cores: ['#c8102e', '#111111', '#ffffff'], faixa: 'v'},
 };
