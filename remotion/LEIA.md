@@ -1,5 +1,10 @@
 # Kit REMOTION — Anima Futebol e Curiosidades da IA (desde 29/11/2026, decisão do Luis)
 
+> **CORREÇÃO DO KIT EM 05/12/2026 (pedido do Luis, vale para o Anima Futebol e o Curiosidades da IA):**
+> o cabelo comprido (`penteado: 'longo'`) fica SEMPRE ATRÁS do corpo/camisa (componente `CabeloTras`, já desenhado
+> pela `<Pessoa>` e pelo `<Close>` antes do tronco) e os braços parados ficam AO LADO do corpo, na frente do tronco,
+> nunca escondidos atrás dele. Não desenhe cabelo comprido por cima do tronco nem braços atrás do corpo em cenas próprias.
+
 Pedido do Luis em 29/11/2026: **as animações dos dois canais passam a ser feitas no Remotion** (vídeo em React/SVG, vetorial, com movimento de mola),
 no lugar das cenas em Python do `curiosidades/desenho/motor.py`. A voz, a mixagem de áudio (efeitos, trilha) e todas as regras de roteiro,
 visual, fatos, legendas e publicação continuam as mesmas da ROTINA.md (futebol) e da curiosidades/desenho/LEIA.md (fábulas). Muda só **onde se desenha**.

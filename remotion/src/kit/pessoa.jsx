@@ -22,8 +22,8 @@ const getExpr = (e) => EXPR[ALIAS[e] || e] || EXPR.neutro;
 
 // gestos -> ângulo dos braços em radianos (0 = caído; positivo = abre para fora/levanta)
 export const GESTOS = {
-  caido: () => [0.12, 0.12],
-  hang: () => [0.12, 0.12],
+  caido: () => [0.2, 0.2],
+  hang: () => [0.2, 0.2],
   acena: (f) => [0.15, 2.6 + 0.35 * Math.sin(f * 0.5)],
   aponta: (f) => [0.15, 1.55 + 0.04 * Math.sin(f * 0.2)],
   point: (f) => [0.15, 1.55 + 0.04 * Math.sin(f * 0.2)],
@@ -41,11 +41,17 @@ export const GESTOS = {
   run: (f) => [0.5 + 0.5 * Math.sin(f * 0.6), 0.5 - 0.5 * Math.sin(f * 0.6)],
 };
 
+// CABELO DE TRÁS (05/12/2026, pedido do Luis): a parte comprida do cabelo 'longo' fica ATRÁS do corpo/roupa,
+// nunca na frente do tronco. Pessoa e Close desenham isto ANTES do corpo; a Cabeca só desenha a franja.
+export const CabeloTras = ({cabelo = '#5b3a1e', penteado = 'curto'}) => (penteado === 'longo'
+  ? <path d="M-160,-600 C-190,-380 -150,-300 -120,-300 L120,-300 C150,-300 190,-380 160,-600 Z" fill={cabelo} stroke={INK} strokeWidth={SW} />
+  : null);
+
 const piscando = (f, seed) => { const p = (f + seed * 37) % 97; return p >= 0 && p < 3; };
 
 /** cabeça (centro em 0,-575 no boneco de 760). Também usada pelo Close. */
 export const Cabeca = ({f = 0, seed = 1, pele = '#f3c9a2', cabelo = '#5b3a1e', penteado = 'curto', expr = 'neutro', look = 0, boca = 0,
-  oculos = false, barba = false, velho = false, lagrima = 0, blink = null, bone = null}) => {
+  oculos = false, barba = false, velho = false, lagrima = 0, blink = null, bone = null, tras = true}) => {
   const E = getExpr(expr);
   const pis = blink === null ? piscando(f, seed) && E.olho > 0.7 : blink;
   const lk = clamp(look, -1, 1) * 13;
@@ -90,7 +96,7 @@ export const Cabeca = ({f = 0, seed = 1, pele = '#f3c9a2', cabelo = '#5b3a1e', p
   const cab = cabelo;
   return (
     <g>
-      {penteado === 'longo' && <path d="M-160,-600 C-190,-380 -150,-300 -120,-300 L120,-300 C150,-300 190,-380 160,-600 Z" fill={cab} stroke={INK} strokeWidth={SW} />}
+      {tras && <CabeloTras cabelo={cab} penteado={penteado} />}
       <circle cx={-142} cy={-560} r={34} fill={pele} stroke={INK} strokeWidth={SW} />
       <circle cx={142} cy={-560} r={34} fill={pele} stroke={INK} strokeWidth={SW} />
       <circle cx={0} cy={-575} r={148} fill={pele} stroke={INK} strokeWidth={SW} />
@@ -147,7 +153,7 @@ export const Pessoa = ({f = 0, x, y, h = 1000, seed = 2, flip = false, expr = 'n
   const c2 = camisa ? camisa[1] : null;
   const shortC = camisa ? camisa[2] : null;
   const arm = (side, ang) => (
-    <g transform={`translate(${side * 108},-392) rotate(${side * -ang * 57.3})`}>
+    <g transform={`translate(${side * 140},-400) rotate(${side * -ang * 57.3})`}>
       <rect x={-27} y={-10} width={54} height={205} rx={27} fill={c1} stroke={INK} strokeWidth={SW} />
       <circle cx={0} cy={205} r={36} fill={pele} stroke={INK} strokeWidth={SW} />
     </g>
@@ -164,13 +170,12 @@ export const Pessoa = ({f = 0, x, y, h = 1000, seed = 2, flip = false, expr = 'n
     <g transform={`translate(${x},${y}) scale(${flip ? -1 : 1},1)`}>
       {sombra && <ellipse cx={0} cy={6} rx={h * 0.22} ry={h * 0.03} fill="rgba(20,10,30,.25)" />}
       <g transform={`translate(0,${-bob}) rotate(${tl}) scale(${s * (2 - squash)},${s * squash})`}>
+        <CabeloTras cabelo={cabelo} penteado={penteado} />
         {perna(-1, -pe)}
         {perna(1, -pernaD)}
         {/* short do atleta ou barra da calça */}
         {camisa && <path d="M-115,-250 L115,-250 L120,-150 L-120,-150 Z" fill={shortC} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />}
         {saia && <path d="M-120,-250 L120,-250 L150,-130 L-150,-130 Z" fill={calca} stroke={INK} strokeWidth={SW} strokeLinejoin="round" />}
-        {arm(-1, ae)}
-        {arm(1, ad)}
         <g>
           <rect x={-122} y={-440} width={244} height={camisa ? 210 : 290} rx={80} fill={c1} stroke={INK} strokeWidth={SW} />
           {camisa && faixa === 'v' && <g clipPath={undefined}>{[-60, 0, 60].map((dx) => <rect key={dx} x={dx - 16} y={-436} width={32} height={202} fill={c2} />)}</g>}
@@ -180,9 +185,12 @@ export const Pessoa = ({f = 0, x, y, h = 1000, seed = 2, flip = false, expr = 'n
           {camisa && <path d="M-46,-440 L0,-400 L46,-440" fill="none" stroke={c2 || '#fff'} strokeWidth={12} strokeLinecap="round" />}
           {num && <text x={0} y={-290} textAnchor="middle" fontFamily="Archivo" fontSize={92} fill="#fff" stroke={INK} strokeWidth={7} paintOrder="stroke" transform={flip ? 'scale(-1,1)' : undefined}>{num}</text>}
         </g>
+        {/* braços DEPOIS do tronco (05/12/2026): ficam ao lado do corpo, nunca escondidos atrás dele */}
+        {arm(-1, ae)}
+        {arm(1, ad)}
         <rect x={-34} y={-470} width={68} height={50} fill={pele} stroke={INK} strokeWidth={SW} />
         <Cabeca f={f} seed={seed} pele={pele} cabelo={cabelo} penteado={penteado} expr={expr} look={flip ? -look : look} boca={boca} oculos={oculos}
-          barba={barba} velho={velho} lagrima={lagrima} bone={bone} />
+          barba={barba} velho={velho} lagrima={lagrima} bone={bone} tras={false} />
       </g>
     </g>
   );
@@ -207,10 +215,11 @@ export const Close = ({f = 0, dx = 0, s = 1, shake = 0, cores = {}, roupa = null
   return (
     <svg viewBox={`0 0 ${width} ${height}`} width={width} height={height} style={{position: 'absolute', inset: 0}}>
       <g transform={`translate(${cx},${cy + 575 * k}) scale(${k})`}>
+        <CabeloTras cabelo={c.cabelo} penteado={c.penteado} />
         <path d="M-260,-330 C-240,-420 240,-420 260,-330 L300,400 L-300,400 Z" fill={r} stroke={INK} strokeWidth={9} />
         <path d="M-60,-420 L0,-360 L60,-420" fill="none" stroke={mul(r, 0.7)} strokeWidth={14} strokeLinecap="round" />
         <rect x={-34} y={-470} width={68} height={60} fill={c.pele || '#f3c9a2'} stroke={INK} strokeWidth={9} />
-        <Cabeca f={f} {...c} />
+        <Cabeca f={f} {...c} tras={false} />
       </g>
     </svg>
   );
