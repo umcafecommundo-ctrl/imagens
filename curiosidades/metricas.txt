@@ -133,3 +133,8 @@
 2026-12-02 | 11h | YouTube (Short + vídeo normal) | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
   -> pai: o mais fraco da fase fábula (TikTok 111, sem compartilhamentos). Prévia (<48 h): A mãe que ninguém via (03/12) IG 1,6 mil,
      56,3 s (empata o recorde), 77,8% passou dos 3 s, 1 compart.; TikTok 409. Mãe segue a melhor; 05/12 testa amizade/autoestima ("Do tamanho que a gente sente").
+2026-12-03 | 11h | [FÁBULA] A mãe que ninguém via | instagram | 1571 | 40% (77,7% passou dos 3 s; pulo IGRE30 22,3%) | 56,2 s / 142 s | 0 (1 compart.)
+2026-12-03 | 11h | [FÁBULA] A mãe que ninguém via | tiktok | 410 | sem dado | sem dado / 142 s | 0 (0 compart.)
+2026-12-03 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> mãe confirma o topo (56,2 s, pulo 22,3%). Prévia (<48 h): O fio entre irmãos (04/12) IG 1,5 mil, 52,8 s, pulo 26,0%, 5 compart.
+     (recorde de compartilhamentos); TikTok 368, 1 compart. 06/12 é a 1ª com as MUDANÇAS DE 05/12 ("A chuva de penas", vó).
