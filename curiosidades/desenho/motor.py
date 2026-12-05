@@ -45,7 +45,9 @@ def narrar(pasta):
     linhas = list(h.LINES) + [getattr(h, 'FALA_TIKTOK', 'Você sabia dessa? Comenta aqui, e segue pra mais curiosidades!')]
 
     async def one(i, text):
-        c = edge_tts.Communicate(text, getattr(h, 'VOZ', VOZ), rate=getattr(h, 'RATE', RATE), pitch=getattr(h, 'PITCH', '+0Hz'), proxy=proxy, boundary='WordBoundary')
+        # VOZ_LINHA = {i: (voz, rate, pitch)} opcional: voz por frase (esquete com 2 personagens)
+        vz, rt, pt = getattr(h, 'VOZ_LINHA', {}).get(i, (getattr(h, 'VOZ', VOZ), getattr(h, 'RATE', RATE), getattr(h, 'PITCH', '+0Hz')))
+        c = edge_tts.Communicate(text, vz, rate=rt, pitch=pt, proxy=proxy, boundary='WordBoundary')
         words = []
         mp3 = os.path.join(pasta, 'voz', f'l{i}.mp3')
         with open(mp3, 'wb') as f:

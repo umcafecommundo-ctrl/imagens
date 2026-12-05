@@ -187,3 +187,9 @@ export const Calendario = ({x, y, dia, mes = 'NOV', s = 1}) => (<g transform={`t
   <text x={0} y={-108} textAnchor="middle" fontFamily="Archivo" fontSize={52} fill="#fff">{mes}</text>
   <text x={0} y={140} textAnchor="middle" fontFamily="Archivo" fontSize={170} fill={INK}>{dia}</text>
 </g>);
+
+// ---------------------------------------------------------------- ESQUETE (05/12/2026, pedido do Luis): torcedores rivais FIXOS
+// Mesmo rosto e cabelo em todos os vídeos; a camisa muda com os times do assunto: <Pessoa {...BIRA} camisa={time('X').cores} faixa={time('X').faixa}/>
+// e no close: <Close {...BIRA} roupa={time('X').cores[0]}/>. Voz: Bira grave, Duda mais agudo (VOZ_LINHA no historia.py; ver futebol/2026-12-05-17h).
+export const BIRA = {pele: '#8a5a3c', cabelo: '#1b1410', penteado: 'careca', barba: true, calca: '#3e4a6b', seed: 11};
+export const DUDA = {pele: '#f3c9a2', cabelo: '#c8742a', penteado: 'curto', oculos: true, calca: '#2e3a52', seed: 12};

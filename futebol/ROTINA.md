@@ -20,6 +20,8 @@ Valem acima de qualquer regra deste arquivo que diga o contrário (inclusive qua
    na 1ª aparição e boca mexendo em quem fala. Começa já na provocação (sem narrador explicando) e termina pedindo comentário de 1
    palavra. Valem as regras de sempre: sem escudo, mascote oficial, jogador real desenhado, aposta ou ofensa a torcida; sem humor em
    assunto de briga, violência ou tragédia. Primeiro esquete: final da Copa do Brasil, Grêmio x Palmeiras (05/12, véspera).
+   Rostos fixos: `BIRA` e `DUDA` em `remotion/src/kit/futebol.jsx` (camisa = `camisa={time('X').cores}`); voz de cada um por frase com
+   `VOZ_LINHA` no historia.py (Bira grave, Duda agudo). Modelo: `futebol/2026-12-05-17h/` (1º esquete).
 3. **SEM RÓTULO DE SÉRIE (teste de 05/12 a 11/12)**: não mostrar "SÉRIE · EP. N" na 1ª cena, na capa nem nas legendas; trocar a frase
    "pra não perder o próximo episódio" por "Segue @anima.futebol". O 1º quadro abre direto no fato ou na provocação (o rosto em close
    continua). A série segue só no registro interno (agenda, temas.txt, series.txt).
