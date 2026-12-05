@@ -1,3 +1,14 @@
+# MUDANÇAS DE 05/12/2026 — aprovadas pelo Luis após a análise das visualizações. VALEM ACIMA DE TUDO ABAIXO.
+1. **LIPE NO COMEÇO**: a 1ª frase segue "Nesta cidade, ...", curta, e o Lipe já entra com o problema DELE até os 5 s. Uma piada ou
+   surpresa nos primeiros 15 s. Nada de 20 s explicando a cidade antes da história.
+2. **REVIRAVOLTA NO FINAL**: o fim revela algo que muda o sentido do que veio antes (plantar a pista no meio). A capa e a 1ª frase
+   não entregam a lição. A moral continua, curta, sem repetir o que a cena já mostrou.
+3. **RITMO**: corte ou mudança de enquadramento a cada 3 a 5 s; nenhum plano passa de 5 s.
+4. **PEDIDO DE COMPARTILHAR ESPECÍFICO**: ligado à história, no vídeo e nas legendas (ex.: "Manda pra quem sempre segura o seu
+   guarda-chuva"), no lugar do genérico "Manda pra quem precisa ver isso".
+5. **SEM VÍDEO NORMAL HORIZONTAL no YouTube**: só TikTok, Instagram Reels e YouTube Short (não renderizar nem agendar a versão --h).
+6. **O QUE MEDIR**: registrar em curiosidades/metricas.txt a taxa de pulo do Reel (IGRE30) e os compartilhamentos (IGRE21).
+
 # DESDE 29/11/2026: A ANIMAÇÃO É FEITA NO REMOTION (pedido do Luis). VALE ACIMA DE TUDO ABAIXO.
 Leia INTEIRO `remotion/LEIA.md` e o exemplo `remotion/exemplos/fabula-ceu-dos-obrigados/` (historia.py + cenas.jsx; vertical E horizontal).
 As regras de roteiro, personagens (Lipe e família com as MESMAS cores), voz (ElevenLabs Marcio com eleven.py; reserva Antonio), trilha, SFX,

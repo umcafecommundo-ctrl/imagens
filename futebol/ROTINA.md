@@ -10,6 +10,24 @@ Há dois modos:
 - **EXECUTOR** (tarefa fixa de hora em hora, HH:05, 07h-23h): pega o slot da agenda daquela hora e roda o MODO POST.
 
 ---------------------------------------------------------------------------------------------------
+## MUDANÇAS DE 05/12/2026 (aprovadas pelo Luis após a análise das visualizações)
+Valem acima de qualquer regra deste arquivo que diga o contrário (inclusive quantidade de posts e séries na tela).
+1. **2 a 3 posts por dia** (não mais 4) no Instagram e no YouTube; TikTok continua no máximo 2. Menos posts, só assunto forte:
+   europeu, base e Sub-17 só entram se não houver nenhum fato forte do futebol brasileiro ou da Libertadores.
+2. **1 ESQUETE por dia** (conta como um dos 2-3 posts; tipo ESQUETE na agenda; de preferência o do jogo principal; tiktok sim):
+   dois personagens FIXOS e originais, torcedores rivais, o **BIRA** e o **DUDA** (mesmo rosto e cabelo em todos os vídeos; a camisa
+   leva as cores dos times do assunto). Diálogo curto e bem-humorado sobre fatos checados, 20 a 30 s, com placa do nome de quem fala
+   na 1ª aparição e boca mexendo em quem fala. Começa já na provocação (sem narrador explicando) e termina pedindo comentário de 1
+   palavra. Valem as regras de sempre: sem escudo, mascote oficial, jogador real desenhado, aposta ou ofensa a torcida; sem humor em
+   assunto de briga, violência ou tragédia. Primeiro esquete: final da Copa do Brasil, Grêmio x Palmeiras (05/12, véspera).
+3. **SEM RÓTULO DE SÉRIE (teste de 05/12 a 11/12)**: não mostrar "SÉRIE · EP. N" na 1ª cena, na capa nem nas legendas; trocar a frase
+   "pra não perder o próximo episódio" por "Segue @anima.futebol". O 1º quadro abre direto no fato ou na provocação (o rosto em close
+   continua). A série segue só no registro interno (agenda, temas.txt, series.txt).
+4. **O QUE MEDIR**: no passo 1b, registrar também a taxa de pulo do Reel (IGRE30) e os compartilhamentos (IGRE21) em
+   futebol/metricas.txt. Referência de 20/11 a 04/12: pulo ~38% (antes ~32%). No planejamento de 12/12, comparar o teste com isso
+   e avisar o Luis do resultado com PushNotification.
+
+---------------------------------------------------------------------------------------------------
 ## MUDANÇAS DE 21/11/2026 (pedido do Luis, a partir do vídeo "O Jeito Certo de Postar Shorts Feitos com IA")
 Valem acima de qualquer regra antiga que diga o contrário:
 1. **PRIMEIRO QUADRO = CAPA NO FEED**: o vídeo já abre (quadro 0, sem fade) com um ROSTO EM CLOSE enchendo a tela, já reagindo,
@@ -78,12 +96,12 @@ No vídeo: a 1ª cena mostra a marca da série grande (ex.: `QUEM CAI? · EP. 4`
    Se a métrica não existir no Metricool, registre o que tiver (views, comentários) e siga. Commit junto com a agenda.
 2. Pesquise (WebSearch/WebFetch, 2 fontes) os JOGOS de D com horário de Brasília: Brasileirão, Copa do Brasil, Série B/playoffs,
    Libertadores, Sul-Americana, Seleção, e os grandes da Europa com brasileiro. Escolha o **JOGO PRINCIPAL** e até 2 outros jogos grandes.
-3. Monte até 4 slots para D (regras em "Quantidade e horários"). Para cada slot defina:
+3. Monte 2 a 3 slots para D (1 deles ESQUETE, ver MUDANÇAS DE 05/12) (regras em "Quantidade e horários"). Para cada slot defina:
    - `post` = horário do post; `inicio` = quando a tarefa POST deve começar:
      - PRÉVIA/NOTÍCIA: inicio = post - 50 min.
      - PÓS-JOGO de pontos corridos: inicio = início do jogo + 1h50 (o post sai ~25-35 min depois).
      - PÓS-JOGO de mata-mata que pode ter prorrogação/pênaltis: inicio = início + 1h55 (se o jogo não tiver acabado, a tarefa espera).
-   - tipo (PREVIA, POS-JOGO, NOTICIA), série, jogo/assunto, `tiktok: sim/não` (só 2 no dia, do jogo principal).
+   - tipo (PREVIA, POS-JOGO, NOTICIA, ESQUETE), série, jogo/assunto, `tiktok: sim/não` (só 2 no dia, do jogo principal).
 4. Escreva `futebol/agenda/D.txt` (uma linha por slot: `inicio | post | tipo | série | jogo ou assunto | tiktok sim/não`),
    commit "futebol: agenda D" e push (fetch+rebase+push até 3 vezes).
 5. **NÃO crie tarefas** (decisão do Luis em 22/11/2026): uma tarefa agendada não pode mais criar outras tarefas sem aprovação,
