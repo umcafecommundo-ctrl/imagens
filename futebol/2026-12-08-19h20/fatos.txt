@@ -1,0 +1,5 @@
+Barcelona 2x1 Manchester City, Champions League (fase de liga, 6ª rodada), ter 8/12/2026, Camp Nou | Sportsdunia ("FC Barcelona defeated Manchester City 2–1") + Libero.pe ("Resultado 2 a 1 en el Camp Nou") + Minuto60
+Fermín López fez o 1º gol (1x0 Barcelona) | Libero.pe ("Gol de Fermín López para el 1-0") + Sportsdunia + ESPN placar (Fermín López 34') -> usar só "abriu o placar", sem minuto e sem "de cabeça"
+Haaland empatou aos 73 minutos (1x1) | Sportsdunia ("equalizing in the 73rd minute") + Minuto60 ("igualar el marcador en el minuto 73") + Libero.pe ("Gol de Erling Haaland para el 1-1")
+Raphinha (brasileiro) fez o 2º gol do Barcelona aos 78 minutos, com passe de Dani Olmo (cinco minutos depois do empate) | Sportsdunia ("Dani Olmo threaded an incisive pass into the area for Raphinha", 78') + Minuto60 ("En el minuto 78 ... filtró un pase preciso para habilitar al brasileño", "La jugada comenzó con la intervención de Olmo")
+Sem expulsão citada | Sportsdunia + Minuto60
