@@ -23,7 +23,8 @@ export const TIMES = {
   JAPÃO: {cores: ['#1d3f8a', '#ffffff', '#1d3f8a'], faixa: null},
   CHELSEA: {cores: ['#034694', '#ffffff', '#034694'], faixa: null}, LIVERPOOL: {cores: ['#c8102e', '#c8102e', '#c8102e'], faixa: null},
   'REAL MADRID': {cores: ['#ffffff', '#c9a227', '#ffffff'], faixa: null}, BARCELONA: {cores: ['#a3133a', '#1d3f8a', '#1d3f8a'], faixa: 'v'},
-  PSG: {cores: ['#1d2f5e', '#d4282c', '#1d2f5e'], faixa: null}, MILAN: {cores: ['#c8102e', '#111111', '#ffffff'], faixa: 'v'},
+  PSG: {cores: ['#1d2f5e', '#d4282c', '#1d2f5e'], faixa: null}, TOLUCA: {cores: ['#d0102b', '#ffffff', '#d0102b'], faixa: null},
+  SUNDOWNS: {cores: ['#f5c400', '#1b6b3a', '#1b6b3a'], faixa: null}, MILAN: {cores: ['#c8102e', '#111111', '#ffffff'], faixa: 'v'},
 };
 export const time = (nome) => TIMES[nome] || {cores: ['#3a6fd8', '#ffffff', '#ffffff'], faixa: null};
 
