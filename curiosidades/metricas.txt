@@ -155,3 +155,9 @@
   -> 1ª com as MUDANÇAS DE 05/12: recorde de tempo médio no IG (64,8 s) e melhor TikTok recente (451), mas só 1 compartilhamento
      (o pedido "faz chover pena nela" rendeu pouco). 09/12 volta para o pai ("Vermelho de vergonha", pai que dança no portão; cachecol como pista)
      com pedido de compartilhar mais direto: "Manda pro pai que já pagou mico por você".
+2026-12-07 | 11h | [FÁBULA] A frase que ia voltar | instagram | 1477 | ~42% (76,5% passou dos 3 s; pulo IGRE30 23,5%) | 64,2 s / 152 s | 0 (0 compart.)
+2026-12-07 | 11h | [FÁBULA] A frase que ia voltar | tiktok | 998 | sem dado | sem dado / 156 s | 0 (0 compart.)
+2026-12-07 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> mãe com reviravolta (eco): RECORDE no TikTok (998, mais que o dobro) e tempo médio no IG igual ao recorde (64,2 s), pulo 23,5%,
+     mas 0 compartilhamentos nas duas redes ("Manda pra quem te dá boa noite" não puxou envio). 10/12 testa irmã ("A estrelinha das nove",
+     Bia elogia escondido) com pedido mais direto: "Manda pra quem implica com você, mas te elogia escondido".
