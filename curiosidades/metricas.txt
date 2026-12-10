@@ -161,3 +161,8 @@
   -> mãe com reviravolta (eco): RECORDE no TikTok (998, mais que o dobro) e tempo médio no IG igual ao recorde (64,2 s), pulo 23,5%,
      mas 0 compartilhamentos nas duas redes ("Manda pra quem te dá boa noite" não puxou envio). 10/12 testa irmã ("A estrelinha das nove",
      Bia elogia escondido) com pedido mais direto: "Manda pra quem implica com você, mas te elogia escondido".
+2026-12-08 | 11h | [FÁBULA] Os balões sem resposta | instagram | 1456 | ~37% (73,7% passou dos 3 s; pulo IGRE30 26,3%) | 57,9 s / 158 s | 0 (0 compart.)
+2026-12-08 | 11h | [FÁBULA] Os balões sem resposta | tiktok | 404 | sem dado | sem dado / 161 s | 0 (0 compart.)
+2026-12-08 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> avô com reviravolta: abaixo da média (pulo 26,3%, 0 compartilhamentos nas duas redes). Mãe segue a melhor aposta (TikTok 998 em 07/12):
+     11/12 volta para a mãe ("O passarinho da mãe", sonho que vira passarinho; pista = migalhas na janela) com pedido "Manda pra sua mãe e pergunta qual era o sonho dela".
