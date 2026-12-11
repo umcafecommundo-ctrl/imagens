@@ -137,7 +137,7 @@ export const Cabeca = ({f = 0, seed = 1, pele = '#f3c9a2', cabelo = '#5b3a1e', p
 export const Pessoa = ({f = 0, x, y, h = 1000, seed = 2, flip = false, expr = 'neutro', look = 0, gesto = null, braco_e = null, braco_d = null,
   boca = 0, walk = 0, tilt = null, squash = 1, sombra = true, lagrima = 0, pele = '#f3c9a2', cabelo = '#5b3a1e', penteado = 'curto',
   roupa = '#f4b63f', calca = '#3e6fb8', barba = false, oculos = false, velho = false, bone = null, saia = false, camisa = null, faixa = null,
-  num = null, meia = null, chute = 0, run = null}) => {
+  num = null, meia = null, chute = 0, run = null, blink = null}) => {
   const s = h / 760;
   let [ae, ad] = (GESTOS[gesto] || GESTOS.caido)(f);
   if (braco_e !== null) ae = braco_e;
@@ -190,7 +190,7 @@ export const Pessoa = ({f = 0, x, y, h = 1000, seed = 2, flip = false, expr = 'n
         {arm(1, ad)}
         <rect x={-34} y={-470} width={68} height={50} fill={pele} stroke={INK} strokeWidth={SW} />
         <Cabeca f={f} seed={seed} pele={pele} cabelo={cabelo} penteado={penteado} expr={expr} look={flip ? -look : look} boca={boca} oculos={oculos}
-          barba={barba} velho={velho} lagrima={lagrima} bone={bone} tras={false} />
+          barba={barba} velho={velho} lagrima={lagrima} bone={bone} blink={blink} tras={false} />
       </g>
     </g>
   );

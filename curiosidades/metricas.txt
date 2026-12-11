@@ -166,3 +166,9 @@
 2026-12-08 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
   -> avô com reviravolta: abaixo da média (pulo 26,3%, 0 compartilhamentos nas duas redes). Mãe segue a melhor aposta (TikTok 998 em 07/12):
      11/12 volta para a mãe ("O passarinho da mãe", sonho que vira passarinho; pista = migalhas na janela) com pedido "Manda pra sua mãe e pergunta qual era o sonho dela".
+2026-12-09 | 11h | [FÁBULA] Vermelho de vergonha | instagram | 1502 | ~40% (78,2% passou dos 3 s; pulo IGRE30 21,8%) | 60,9 s / 153 s | 0 (2 compart.)
+2026-12-09 | 11h | [FÁBULA] Vermelho de vergonha | tiktok | 425 | sem dado | sem dado / 166 s | 1 (1 compart.)
+2026-12-09 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> pai com reviravolta (cachecol): MENOR taxa de pulo até agora no IG (21,8%) e 78,2% passaram dos 3 s; 2 compartilhamentos com o pedido
+     "Manda pro pai que já pagou mico por você". Pai segura bem o começo: 12/12 volta para o pai ("A bateria do pai", bateria no peito;
+     pista = o Lipe dorme em 2% e acorda em 100%) com pedido "Manda pro pai que chega em casa sem bateria".
