@@ -1,0 +1,8 @@
+# fatos do post 2026-12-12 19h (ESQUETE, BASTIDORES EP. 29 só no registro interno)
+Palmeiras 0x0 Mamelodi Sundowns em 120 min; Sundowns vence nos pênaltis por 5 a 4 e elimina o Palmeiras na semi do Intercontinental | Placar, Jovem Pan, TMC, Lance! (fatos.txt de 2026-12-12-16h25)
+Palmeiras ganhou o Paulistão 2026 (8/3, Novorizontino) | Revista Oeste 06/12 + Tribuna de Jundiaí 09/12 + ABC do ABC
+Palmeiras ganhou a Libertadores 2026 (28/11, 1x0 Estudiantes) | Revista Oeste 06/12 + Tribuna de Jundiaí 09/12 + ABC do ABC
+Copa do Brasil 2026 é o 5º título (penta) do Palmeiras na competição | Revista Oeste ("cinco títulos da Copa do Brasil") + ABC do ABC ("quinto título do torneio")
+Flamengo anunciou o uruguaio Joaquín Papa como técnico na sexta 11/12, contrato de dois anos, vem do Independiente del Valle | GP1 11/12 16h26 + ABCD Jornal 11/12 + TV Sim 11/12 + NETFLA 12/12
+Supercopa do Brasil 2027 é Flamengo x Palmeiras | Revista Oeste ("enfrentará o Flamengo" na Supercopa) + TV Sim 06/12
+NÃO USAR: data/local da Supercopa (24/1, Mané Garrincha: só TV Sim, não oficial); estreia de Papa na Supercopa (só TV Sim, "deve"); idade de Papa (só TV Sim); total de títulos no ano (3 ou 4, fontes divergem)
