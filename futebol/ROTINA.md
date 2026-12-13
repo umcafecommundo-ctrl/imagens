@@ -10,6 +10,20 @@ Há dois modos:
 - **EXECUTOR** (tarefa fixa de hora em hora, HH:05, 07h-23h): pega o slot da agenda daquela hora e roda o MODO POST.
 
 ---------------------------------------------------------------------------------------------------
+## MUDANÇAS DE 13/12/2026 (aprovadas pelo Luis: teste de 7 dias, agendas de 14/12 a 20/12)
+Valem acima de qualquer regra deste arquivo que diga o contrário (inclusive duração, ESQUETE diário e quantidade de prévias).
+1. **1 HISTÓRIA por dia** (tipo HISTORIA na agenda, TikTok sim): UMA história curiosa ou polêmica do futebol, com começo, meio e
+   resposta no fim. NÃO é boletim nem lista de notícias. Preferir dinheiro e rivalidade (ex. de formato: quanto custou um erro, o
+   dia em que um rival ajudou o outro). **60 a 80 s**, 10 a 16 frases; o limite de 30 s e de 4 a 6 frases NÃO vale para ela.
+   Pode usar fato antigo. Horário: 12h ou 19h, o que ficar a 1h30 ou mais dos outros; inicio = post - 90 min.
+2. **1ª frase = a afirmação ou o número que gera discussão**, já no 1º segundo (capa e voz), sem introdução. A afirmação tem que
+   ser verdadeira e provada no próprio vídeo; a regra de 2 fontes por fato continua. A resposta só vem no fim.
+3. **Total de 2 a 3 posts por dia**: a HISTÓRIA + até 2 de jogo grande (20 a 30 s). Prévia: no máximo 1 por dia, só de jogo grande,
+   e nunca o mesmo "passa ou não passa?" repetido em dois posts. ESQUETE só em dia de final ou clássico.
+4. **TikTok**: a HISTÓRIA + no máximo 1 outro. Continua sem rótulo de série/episódio.
+5. **Medir em 21/12**: views, taxa de pulo (IGRE30), tempo médio (IGRE24) e compartilhamentos (IGRE21 e TKPO10), HISTÓRIA x demais.
+
+---------------------------------------------------------------------------------------------------
 ## MUDANÇAS DE 05/12/2026 (aprovadas pelo Luis após a análise das visualizações)
 Valem acima de qualquer regra deste arquivo que diga o contrário (inclusive quantidade de posts e séries na tela).
 1. **2 a 3 posts por dia** (não mais 4) no Instagram e no YouTube; TikTok continua no máximo 2. Menos posts, só assunto forte:

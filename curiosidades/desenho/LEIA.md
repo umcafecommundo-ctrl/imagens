@@ -29,6 +29,13 @@ Fábulas emocionantes em desenho 2D (traço grosso, cores chapadas e vivas), 3ª
 Exemplo completo: `curiosidades/2026-11-27-fabula/historia.py` (O pote de tempo). Kit: `fabula.py`
 (`from kit import *; import kit; from sombrio import *; from fabula import *` e `instala_legenda_fab(CHAVES)` no topo).
 
+## MUDANÇAS DE 13/12/2026 (aprovadas pelo Luis: teste de 7 dias, posts de 15/12 a 21/12)
+Somam-se às de 05/12. A duração continua a mesma (120 a 175 s).
+1. "Nesta cidade, ..." com no máximo 10 palavras. A 2ª frase já é o LIPE falando em 1ª pessoa ("Eu ...") uma coisa engraçada
+   sobre o problema dele: piada nos primeiros 8 s. A explicação de como a cidade funciona vem só depois.
+2. Final com revelação que o público não espera, com pista plantada no meio. Sem anunciar a lição antes.
+3. Registrar "teste 13/12" na linha do temas.txt desses 7 vídeos.
+
 ## Personagem fixo LIPE (NUNCA mude)
 Menino de uns 8 anos: pele clara-pêssego #f3c9a2, cabelo castanho curto #5b3a1e (penteado 'curto'), camiseta AMARELA #f4b63f,
 calça AZUL #3e6fb8, olhos grandes de íris azul. De pijama: LIPE_PIJAMA (azul-claro #8ec3e8/#6fa8d6), mesmo rosto e cabelo.
