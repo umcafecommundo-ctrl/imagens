@@ -185,3 +185,12 @@
   -> mãe (sonho/passarinho): na média (pulo 24,7%), sem compartilhamentos. Irmãos seguem a melhor aposta de compartilhamento (irmã 10/12: 3 compart.):
      14/12 vai para o irmão mais novo ("A coroa do Lipe", coroa de quem é admirado; pista = a coroa pula quando o Nino diz "eu também")
      com pedido "Manda pro irmão que você copiava em tudo".
+2026-12-12 | 11h | [FÁBULA] A bateria do pai | instagram | 1570 | ~39% (73,1% passou dos 3 s; pulo IGRE30 26,9%) | 56,1 s / 146 s | 0 (0 compart.)
+2026-12-12 | 11h | [FÁBULA] A bateria do pai | tiktok | 481 | sem dado | sem dado / 145 s | 0 (0 compart.)
+2026-12-12 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> pai (bateria): views boas no IG (1.570) e TikTok acima da média (481), mas pulo alto (26,9%) e 0 compartilhamentos.
+     COMPARATIVO 14/12 (pedido do Luis), MUDANÇAS DE 05/12 (06-12/12, 7 fábulas) x antes (27/11-05/12, 10 fábulas):
+     pulo IG 25,4% -> 24,6% (quase igual); tempo médio IG 50,8 s -> 62,3 s (+23%); views TikTok 392 -> 527 (+34%, puxado pelo 998 de 07/12);
+     views IG 1.472 -> 1.526; compartilhamentos (IG+TikTok) 2,2 -> 1,0 por vídeo (caíram). Pedido específico ainda não puxou envio;
+     amizade/irmãos seguem as que mais compartilham. 15/12 testa amigo ("A borboleta azul", 1º vídeo do teste 13/12) com
+     "Manda pro amigo que mora longe. Ele vai entender a borboleta azul".
