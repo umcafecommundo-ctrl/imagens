@@ -194,3 +194,9 @@
      views IG 1.472 -> 1.526; compartilhamentos (IG+TikTok) 2,2 -> 1,0 por vídeo (caíram). Pedido específico ainda não puxou envio;
      amizade/irmãos seguem as que mais compartilham. 15/12 testa amigo ("A borboleta azul", 1º vídeo do teste 13/12) com
      "Manda pro amigo que mora longe. Ele vai entender a borboleta azul".
+2026-12-13 | 11h | [FÁBULA] O gosto de chuva | instagram | 1519 | ~38% (75,6% passou dos 3 s; pulo IGRE30 24,4%) | 61,7 s / 161 s | 0 (0 compart.)
+2026-12-13 | 11h | [FÁBULA] O gosto de chuva | tiktok | 447 | sem dado | sem dado / 161 s | 0 (0 compart.)
+2026-12-13 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> vó (gosto de chuva): na média (pulo 24,4%, 61,7 s), 0 compartilhamentos. Prévia (<48 h): A coroa do Lipe (14/12) IG 1,2 mil, 56,8 s,
+     pulo 26,8%, 0 compart.; TikTok 426, 1 compart. 16/12 volta para a mãe ("O soluço da mãe", 2º vídeo do teste 13/12; Lipe detetive,
+     pistas = bolo, abajur e chuteira) com pedido "Manda pra mãe que sempre diz que já tá cheia".

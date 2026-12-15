@@ -70,12 +70,12 @@ def narrar(pasta):
 
 
 # ------------------------------------------------------------------ tempo e legendas
-def timing(h):
+def timing(h):   # CAUDA = {cena: segundos} na historia.py alonga o fim de uma cena (pausa para um efeito)
     F = kit.T.falas; n = len(h.LINES)
     SC, st = [], 0
     for i in range(n):
         w = F[i]['words'][-1]
-        k = round((LEAD + w['t'] + w['d'] + (END_HOLD if i == n - 1 else TAIL)) * FPS)
+        k = round((LEAD + w['t'] + w['d'] + (END_HOLD if i == n - 1 else getattr(h, 'CAUDA', {}).get(i, TAIL))) * FPS)
         SC.append((st, st + k)); st += k
     w = F[n]['words'][-1]
     cta = round((LEAD + w['t'] + w['d'] + .5) * FPS)
@@ -260,6 +260,13 @@ def build_audio(h, SC, total, cta_len, with_cta, pasta):
         def trill(at, dur=.9, g=.3):
             n = int(dur * SR); tt = np.arange(n) / SR
             add(sfx, np.sin(2 * np.pi * 2900 * tt) * (np.sin(2 * np.pi * 28 * tt) > 0) * np.minimum(1, (dur - tt) / .1) * g, fr(at))
+        @staticmethod
+        def hic(at, g=.4, f0=430):   # soluço de desenho: subidinha curta que corta de repente (16/12/2026)
+            n = int(.17 * SR); tt = np.arange(n) / SR; u = tt / tt[-1]
+            ph = 2 * np.pi * np.cumsum(f0 * (1 + 1.1 * u ** 1.6)) / SR
+            x = np.sin(ph) + .45 * np.sin(2 * ph) + .22 * np.sin(3 * ph)
+            add(sfx, x * np.minimum(1, tt / .012) * np.minimum(1, (tt[-1] - tt) / .006) * g, fr(at))
+            m = int(.05 * SR); add(sfx, lp(rng.standard_normal(m), 5) * env(m, .001, .012) * g * .8, fr(at) + n)
         @staticmethod
         def splash(at, g=.5):
             n = int(.6 * SR); add(sfx, lp(rng.standard_normal(n), 3) * env(n, .005, .18) * g, fr(at))
