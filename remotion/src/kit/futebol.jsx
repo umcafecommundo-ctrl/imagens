@@ -15,7 +15,7 @@ export const TIMES = {
   BAHIA: {cores: ['#ffffff', '#1d4fa8', '#1d4fa8'], faixa: null}, VITÓRIA: {cores: ['#d4282c', '#1b1b1b', '#ffffff'], faixa: 'h'},
   'ATHLETICO-PR': {cores: ['#d4282c', '#111111', '#111111'], faixa: 'h'}, CORITIBA: {cores: ['#ffffff', '#1a6b3c', '#111111'], faixa: 'h'},
   BRAGANTINO: {cores: ['#ffffff', '#d4282c', '#ffffff'], faixa: null}, FORTALEZA: {cores: ['#1d4fa8', '#d4282c', '#ffffff'], faixa: 'h'},
-  CEARÁ: {cores: ['#111111', '#ffffff', '#111111'], faixa: 'v'}, SPORT: {cores: ['#d4282c', '#111111', '#111111'], faixa: 'h'},
+  CEARÁ: {cores: ['#111111', '#ffffff', '#111111'], faixa: 'v'}, SPORT: {cores: ['#d4282c', '#111111', '#111111'], faixa: 'h'}, GUARANI: {cores: ['#1a7a45', '#ffffff', '#ffffff'], faixa: null},
   MIRASSOL: {cores: ['#f4d03f', '#1a7a3c', '#1a7a3c'], faixa: null}, JUVENTUDE: {cores: ['#1a7a3c', '#ffffff', '#ffffff'], faixa: null},
   CHAPECOENSE: {cores: ['#1a7a3c', '#ffffff', '#ffffff'], faixa: null}, REMO: {cores: ['#1b2f6b', '#ffffff', '#ffffff'], faixa: null},
   ESTUDIANTES: {cores: ['#d4282c', '#ffffff', '#ffffff'], faixa: 'v'}, 'RIVER PLATE': {cores: ['#ffffff', '#d4282c', '#111111'], faixa: null},
