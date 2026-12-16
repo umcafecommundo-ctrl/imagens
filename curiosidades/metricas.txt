@@ -200,3 +200,10 @@
   -> vó (gosto de chuva): na média (pulo 24,4%, 61,7 s), 0 compartilhamentos. Prévia (<48 h): A coroa do Lipe (14/12) IG 1,2 mil, 56,8 s,
      pulo 26,8%, 0 compart.; TikTok 426, 1 compart. 16/12 volta para a mãe ("O soluço da mãe", 2º vídeo do teste 13/12; Lipe detetive,
      pistas = bolo, abajur e chuteira) com pedido "Manda pra mãe que sempre diz que já tá cheia".
+2026-12-14 | 11h | [FÁBULA] A coroa do Lipe | instagram | 1239 | ~37% (73,1% passou dos 3 s; pulo IGRE30 26,9%) | 56,8 s / 156 s | 0 (0 compart.)
+2026-12-14 | 11h | [FÁBULA] A coroa do Lipe | tiktok | 429 | sem dado | sem dado / 156 s | 0 (1 compart.)
+2026-12-14 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> irmão mais novo (coroa): abaixo da média no IG (1.239, pulo 26,9%). Prévia (<48 h) do 1º vídeo do teste 13/12, A borboleta azul (15/12, melhor
+     amigo que se muda): RECORDE DE COMPARTILHAMENTOS, 25 no IG em 1 dia (antes o máximo era 6, em 05/12), IG 1.750 views, 64,3 s, pulo 23,5%;
+     TikTok 395, 1 compart. Hipótese (1 vídeo só, confirmar): o pedido é um "recado com senha" que só quem viu entende ("Ele vai entender a borboleta azul").
+     17/12 repete essa fórmula com o avô ("A boina do vô", 3º do teste 13/12): "Manda pra quem sempre apareceu por você. Essa pessoa vai entender a boina".
