@@ -159,3 +159,9 @@
 2026-12-13 | 19h | ESQUETE ep.32 | tiktok | 316 | - | - | 0 | compart. 0
 2026-12-13 | todos | YouTube | sem dados (Metricool consultado em 15/12: nenhuma linha de Shorts) | - | - | - | -
 # leitura 15/12 (48 h de 13/12; Metricool sem retenção): ep.31 e ep.32 abaixo de 60% (59,1% e 59,3%): provável motivo a mesma pergunta "Papa dá certo?" em 2 posts do dia, sobre técnico pouco conhecido. Fala do Abel segurou melhor (pulo 34,2%). Parcial de 14/12 (< 48 h, NÃO usar como resultado): BASTIDORES ep.33 férias do Palmeiras 1393 views, pulo 36,2%, 12,9 s; HISTÓRIA ep.1 (Grêmio 2009) só 148 views no IG e 225 no TikTok com menos de 24 h, pulo 37,9%, tempo médio 17,8 s (maior que os ~10-14 s dos curtos), 0 compart. Conferir de novo em 16/12 (48 h) e em 21/12.
+2026-12-14 | 08h30 (Metricool marca 11h31 UTC) | BASTIDORES ep.33 (férias do Palmeiras) — sem rótulo (48 h) | instagram | 1433 | 63,1% passou dos 3 s | 12,7 s / - | 1 | pulo 36,9% | compart. 0
+2026-12-14 | 08h30 | BASTIDORES ep.33 (férias do Palmeiras) | youtube | 669 | - | 8 s / - | 0 | compart. 0
+2026-12-14 | 19h (Metricool marca 22h05 UTC) | HISTÓRIA ep.1 (Grêmio jogou pra não ganhar, 2009) — sem rótulo (~45 h) | instagram | 287 | 69,7% passou dos 3 s | 23,1 s / 66 s | 0 | pulo 30,3% | compart. 0
+2026-12-14 | 19h | HISTÓRIA ep.1 (2009) | tiktok | 381 | - | - / 66 s | 0 | compart. 0
+2026-12-14 | 19h | HISTÓRIA ep.1 (2009) | youtube | 380 | - | 14 s / 66 s | 0 | compart. 0
+# leitura 16/12 (48 h de 14/12; YouTube VOLTOU a ter dados no Metricool: usar YTVP02/06/08/11/12/17): HISTÓRIA ep.1 segurou melhor (pulo 30,3%, 23,1 s), mas o Instagram entregou pouco (287 views) e ninguém compartilhou. Parcial de 15/12 (< 48 h, NÃO usar como resultado): HISTÓRIA ep.2 (1987, Sport x Flamengo) 1318 views no IG, pulo 32,9%, 26,2 s, 5 compart., 13 coment.; TikTok 350 views, 1 coment.; BASTIDORES ep.34 Cuca 1319 views, pulo 36,7%, 11,3 s, 1 compart. Conferir em 17/12 (48 h) e no balanço de 21/12.
