@@ -207,3 +207,10 @@
      amigo que se muda): RECORDE DE COMPARTILHAMENTOS, 25 no IG em 1 dia (antes o máximo era 6, em 05/12), IG 1.750 views, 64,3 s, pulo 23,5%;
      TikTok 395, 1 compart. Hipótese (1 vídeo só, confirmar): o pedido é um "recado com senha" que só quem viu entende ("Ele vai entender a borboleta azul").
      17/12 repete essa fórmula com o avô ("A boina do vô", 3º do teste 13/12): "Manda pra quem sempre apareceu por você. Essa pessoa vai entender a boina".
+2026-12-15 | 11h | [FÁBULA] A borboleta azul | instagram | 1758 | ~42% (76,6% passou dos 3 s; pulo IGRE30 23,4%) | 64,6 s / 153 s | 0 (25 compart.)
+2026-12-15 | 11h | [FÁBULA] A borboleta azul | tiktok | 398 | sem dado | sem dado / 153 s | 0 (1 compart.)
+2026-12-15 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> melhor amigo (borboleta, 1º do teste 13/12): RECORDE de compartilhamentos confirmado (25 no IG), mais views no IG da semana (1.758) e pulo abaixo
+     da média (23,4%). Prévia (<48 h): O soluço da mãe (16/12, 2º do teste) IG 1.364, 53,3 s, pulo 25,5%, 0 compart.; TikTok 401, 0 compart.
+     18/12 volta para o pai (o que melhor segurou o começo em 09/12) com humor o tempo todo e 2 viradas ("O menino de borracha", 4º do teste)
+     e o pedido com "senha": "Manda pra quem sempre diz que não foi nada. Essa pessoa vai entender o curativo".
