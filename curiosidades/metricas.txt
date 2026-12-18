@@ -214,3 +214,11 @@
      da média (23,4%). Prévia (<48 h): O soluço da mãe (16/12, 2º do teste) IG 1.364, 53,3 s, pulo 25,5%, 0 compart.; TikTok 401, 0 compart.
      18/12 volta para o pai (o que melhor segurou o começo em 09/12) com humor o tempo todo e 2 viradas ("O menino de borracha", 4º do teste)
      e o pedido com "senha": "Manda pra quem sempre diz que não foi nada. Essa pessoa vai entender o curativo".
+2026-12-16 | 11h | [FÁBULA] O soluço da mãe | instagram | 1365 | ~34% (74,5% passou dos 3 s; pulo IGRE30 25,5%) | 53,2 s / 155 s | 0 (0 compart.)
+2026-12-16 | 11h | [FÁBULA] O soluço da mãe | tiktok | 401 | sem dado | sem dado / 155 s | 0 (0 compart.)
+2026-12-16 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> mãe (soluço, 2º do teste 13/12): na média de views do IG, sem nenhum compartilhamento. Prévia (<48 h): A boina do vô (17/12, 3º do teste)
+     IG só 794 views, 65,8 s, pulo 36% (o pior do teste até agora: a abertura com o papel na testa não segurou), TikTok 473 (melhor do TikTok na semana), 0 compart.
+     O único recorde de compartilhamento segue sendo o do melhor amigo (borboleta azul, 25). 19/12 volta para a AMIZADE ("O tênis apertado", 5º do teste):
+     o amigo de infância deixado de lado pela turma nova, piada nos 8 s (andar de pinguim), pista às quatro da tarde, 2 viradas e o pedido com "senha":
+     "Manda pro amigo que você deixou de ver. Ele vai entender o tênis apertado".
