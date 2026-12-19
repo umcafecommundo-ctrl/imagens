@@ -222,3 +222,10 @@
      O único recorde de compartilhamento segue sendo o do melhor amigo (borboleta azul, 25). 19/12 volta para a AMIZADE ("O tênis apertado", 5º do teste):
      o amigo de infância deixado de lado pela turma nova, piada nos 8 s (andar de pinguim), pista às quatro da tarde, 2 viradas e o pedido com "senha":
      "Manda pro amigo que você deixou de ver. Ele vai entender o tênis apertado".
+2026-12-17 | 11h | [FÁBULA] A boina do vô | instagram | 1168 | ~48% (65% passou dos 3 s; pulo IGRE30 35%) | 78,0 s / 162 s | 0 (1 compart.)
+2026-12-17 | 11h | [FÁBULA] A boina do vô | tiktok | 476 | sem dado | sem dado / 162 s | 0 (0 compart.)
+2026-12-17 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> avô (boina, 3º do teste 13/12): pulo alto (35%, o pior do teste), mas quem passou dos 3 s ficou mais (78 s, o maior tempo médio do teste) e o TikTok
+     teve o melhor número da semana (476). Só 1 compartilhamento. 20/12 testa a VÓ com humor visual forte desde o 1º quadro ("O lenço da vó",
+     6º do teste): capa com o close do Lipe de orelhas abanando, piada do cachorro que abana pro carteiro aos 7 s, pistas sonoras (Créc! Pof! Plim!)
+     e o pedido "Manda pra vó que parece séria, mas sempre guarda um bolo pra você".
