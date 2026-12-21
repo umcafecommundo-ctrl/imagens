@@ -236,3 +236,10 @@
      com 65 s de tempo médio; mas só 2 compartilhamentos. Prévia (<48 h): O tênis apertado (19/12, 5º do teste) IG 1204 views, 48,5 s, pulo 28,7%, 5 compart.
      (o 2º melhor do teste em compartilhamentos), TikTok 417. A amizade segue sendo o tema que mais faz mandar pra alguém. 21/12 fecha o teste com o IRMÃO
      ("O irmão sem medo", 7º do teste): piada da professora que dá falta aos 5 s, pista da barra da camiseta e o pedido "Manda pro irmão que sempre segurou a sua camiseta".
+2026-12-19 | 11h | [FÁBULA] O tênis apertado | instagram | 1236 | ~29% (71,3% passou dos 3 s; pulo IGRE30 28,7%) | 48,5 s / 166 s | 0 (5 compart.)
+2026-12-19 | 11h | [FÁBULA] O tênis apertado | tiktok | 419 | sem dado | sem dado / 166 s | 0 (1 compart.)
+2026-12-19 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> amizade (tênis, 5º do teste 13/12): views na média do IG, pulo um pouco alto (28,7%), mas o 2º melhor do teste em compartilhamentos (5, atrás só da
+     borboleta azul, 25). Prévia (<24 h): O lenço da vó (20/12, 6º do teste) IG só 406 views, 43,9 s, pulo 26,9%, 0 compart.; TikTok 417, 0 compart.
+     Os 2 vídeos mais compartilhados do teste são de AMIZADE e têm o pedido com "senha": 22/12 volta para esse tema com o clima da época
+     (amigo secreto da escola, "O presente que não gritou") e o pedido "Manda pro amigo que te deu o que tinha de melhor. Ele vai entender a bolinha".
