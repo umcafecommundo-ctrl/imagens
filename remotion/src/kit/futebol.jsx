@@ -25,6 +25,7 @@ export const TIMES = {
   'REAL MADRID': {cores: ['#ffffff', '#c9a227', '#ffffff'], faixa: null}, BARCELONA: {cores: ['#a3133a', '#1d3f8a', '#1d3f8a'], faixa: 'v'},
   PSG: {cores: ['#1d2f5e', '#d4282c', '#1d2f5e'], faixa: null}, TOLUCA: {cores: ['#d0102b', '#ffffff', '#d0102b'], faixa: null},
   PORTUGUESA: {cores: ['#c8102e', '#1a7a45', '#ffffff'], faixa: 'h'}, SUNDOWNS: {cores: ['#f5c400', '#1b6b3a', '#1b6b3a'], faixa: null}, EVERTON: {cores: ['#1d3f8f', '#f2c230', '#1d3f8f'], faixa: null}, 'AMÉRICA DE CALI': {cores: ['#c8102e', '#ffffff', '#ffffff'], faixa: null}, COQUIMBO: {cores: ['#f5c400', '#111111', '#111111'], faixa: null}, MILAN: {cores: ['#c8102e', '#111111', '#ffffff'], faixa: 'v'}, JUVENTUS: {cores: ['#ffffff', '#111111', '#111111'], faixa: 'v'}, INTER_MILAO: {cores: ['#0a3fa8', '#111111', '#111111'], faixa: 'v'}, LAZIO: {cores: ['#87c4ea', '#ffffff', '#ffffff'], faixa: null}, AL_NASSR: {cores: ['#f5d000', '#1a3a8f', '#1a3a8f'], faixa: null}, AL_AHLI: {cores: ['#0f7a3a', '#ffffff', '#ffffff'], faixa: null},
+  UDINESE: {cores: ['#ffffff', '#111111', '#111111'], faixa: 'v'}, ITALIA: {cores: ['#1f5fbf', '#ffffff', '#ffffff'], faixa: null}, FRANCA: {cores: ['#1d2f6b', '#ffffff', '#c8102e'], faixa: null},
 };
 export const time = (nome) => TIMES[nome] || {cores: ['#3a6fd8', '#ffffff', '#ffffff'], faixa: null};
 
