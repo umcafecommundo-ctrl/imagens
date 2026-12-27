@@ -278,3 +278,10 @@
      IG 1224 views, pulo 26,3% (o menor desde o teste), 52,4 s, 5 compart.; TikTok 179. AVÓS + humor puxam o IG. 27/12 aposta na AVÓ
      ("Branco de Lipe": toda preocupação vira cabelo branco, piada da vó que acende no escuro/lua aos 5 s, pista do plim a cada arte do Lipe,
      pedido "Manda pra vó que ficou de cabelo branco de tanto cuidar de você").
+2026-12-25 | 11h | [FÁBULA] A piada do vô | instagram | 1226 | ~74% (73,8% passou dos 3 s; pulo IGRE30 26,2%) | 52,3 s / 180 s | 0 (5 compart.)
+2026-12-25 | 11h | [FÁBULA] A piada do vô | tiktok | 28 | sem dado | sem dado / 179 s | 0 (0 compart.)
+2026-12-25 | 11h | YouTube Short | youtube | sem dado (métricas de vídeo do YouTube descontinuadas no Metricool) | sem dado | sem dado | sem dado
+  -> avô + humor no Natal: IG 1226 views, pulo 26,2%, 5 compart. (o melhor IG da semana até então); TikTok só 28 views (a prévia "179" era a
+     duração, não views). Prévia (<48 h): O troféu oco (26/12) IG 1498 views, pulo 26,3%, 60,7 s; TikTok 383 views, 43 curtidas.
+     28/12 volta para a MÃE ("A orelha quente": quando pensam em você a orelha esquenta, piada do ovo frito na orelha aos 6 s, pista das
+     horas 6h/12h/2h e da touca da mãe, virada da orelha gelada da mãe, pedido "Manda pra sua mãe. Hoje é a orelha dela que vai esquentar").
