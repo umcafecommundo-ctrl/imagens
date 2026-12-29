@@ -1,0 +1,21 @@
+FATOS — HISTÓRIA 29/12/2026 12h — A Arrancada Heroica (Palmeiras 3x1 São Paulo, 20/09/1942) (cada fato com 2 fontes)
+P1 = palmeiras.com.br/a-arrancada-heroica/ ; P2 = palmeiras.com.br/a-arrancada-heroica/jogos-marcantes-a-arrancada-heroica/ ;
+P3 = gazetaesportiva.com/?p=2048623 ("Arrancada teve clima hostil, arbitragem polêmica e fuga tricolor") ;
+P4 = goal.com/br "De Palestra Itália ao Palmeiras" (14/09/2018) ; P6 = palmeiras.com.br/linha-do-tempo/1941-1950-arrancada-heroica-de-palestra-a-palmeiras/
+- 1942, Segunda Guerra, governo Vargas baixa decreto contra entidades ligadas ao Eixo | P1 (decreto 4.166) + P4 ("Getúlio impôs uma medida") + P6 ("decreto... países do Eixo")
+- Ameaça de perder o patrimônio (bens confiscados) | P1 ("perda total de patrimônio", "poderiam ser confiscados") + P3 ("poderiam ter os bens confiscados") + P6 ("ameaça de perder o patrimônio")
+- Março de 1942: vira "Palestra de São Paulo" | P1 + P4 + P6 (dia diverge: no vídeo só "em março")
+- Em setembro, nova pressão e nova troca | P1 + P4 + P6 (motivo exato do governo NÃO entra)
+- 14/09/1942: vira Sociedade Esportiva Palmeiras | P1 + P4 + P6
+- Jogo 6 dias depois (20/09/1942) | P3 ("apenas seis dias depois da mudança de nome") + P1/P2 (datas 14/09 e 20/09)
+- Jogo contra o São Paulo valia o título paulista | P3 ("jogo que decidiu o título") + P6 ("poderia garantir o título antecipado")
+- Pacaembu lotado | P1 ("milhares de pessoas lotaram o Pacaembu") + P3 ("superlotado") — número 70 mil NÃO usado
+- Time entra com a bandeira do Brasil, ideia do capitão do Exército Adalberto Mendes | P1 + P3 + P6
+- Cláudio abre (1x0), Waldemar de Brito empata | P1 + P3 (+ P2 autores)
+- Del Nero 2x1 (1º tempo) | P1 (43' do 1ºT) + P3 (ordem) ; Echevarrieta 3x1 no 2º tempo | P1 (14' 2ºT) + P3 (antes dos 19' do 2ºT) + P2 (autores)
+- Pênalti para o Palmeiras e Virgílio (São Paulo) expulso | P1 + P3
+- São Paulo sai de campo / abandona (motivo diverge -> "revoltado com o pênalti e a expulsão") | P1 + P3 + P6
+- Pênalti não cobrado | P1 ("não deixavam o Palmeiras cobrar") + P6 ("não deixou a penalidade ser cobrada")
+- 3x1 vale | P2 (resultado oficial 3x1) + P3 ("oficializar a vitória do Palmeiras por 3 a 1")
+- Palmeiras campeão paulista de 1942 | P1 ("comemorou o título") + P3 + P6
+- NÃO usar: leilão (só P3), 70 mil (só P3), frase do Minervino (autoria diverge), acusação de cobiça do estádio (contestada), suspensão de 30 dias (só P3), minutos dos gols, "precisava só de empate", posição do Virgílio.
