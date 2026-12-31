@@ -1,0 +1,15 @@
+# Fatos do vídeo (2 fontes cada). T = trivela.com.br/brasil/flamengo-xinga-ronaldo-corinthians/ ; N = tnh1.com.br/noticia/nid/mentiroso-filho-da-p-diz-ex-fla-sobre-ida-de-ronaldo-ao-corinthians/ ; PF = planetfootball.com/nostalgia/ronaldo-fenomeno-nazario-corinthians-brazil-pele-santos-internacional ; L = lance.com.br/corinthians/dez-anos-apresentava-ronaldo-mudava-patamar.html ; G = gazetadopovo.com.br/esportes/decepcionado-presidente-do-flamengo-critica-ronaldo-bbm6gskwecz0a2tf37nwtmiby (10/12/2008)
+Lesão no joelho esquerdo em 2008, no Milan | PF ("left patella", fev/2008) + G ("lesão no joelho esquerdo")
+Saiu do Milan sem contrato | PF ("free agent") + T ("após saída do Milan")
+Treinou e se recuperou nas instalações do Flamengo, na Gávea, sem assinar | T + G ("enquanto treinava na Gávea")
+Quatro meses treinando na Gávea | T + N + PF
+Ronaldo: "tinha certeza absoluta que ia jogar ali" / "Não fizeram nada" | N + PF
+Flamengo queria esperar a recuperação física antes de assinar | G (Braga, 2008) + N
+Corinthians entra com o presidente Andrés Sanchez | T + PF + L (Andrés presidente em 2008)
+Corinthians tinha jogado a Série B em 2008 | L + PF
+Fecha com o Corinthians em dezembro de 2008 | PF ("December 2008") + G (10/12/2008: fechou com o Corinthians na terça)
+Apresentação em 12/12/2008 no Parque São Jorge, milhares de torcedores (6 mil x 8 mil -> "milhares") | L + PF
+Márcio Braga, ex-presidente do Flamengo, chamou o Ronaldo de "falso" (entrevista de 2025) | T + N
+2009: campeão paulista e da Copa do Brasil | T + N + L
+Gol na final (jogo de ida) da Copa do Brasil contra o Internacional | T + PF
+NÃO usados: salário (só PF), contrato de 1 ano (só G), gol de cabeça contra o Palmeiras (PF não diz cabeça), Libertadores 2010 (sem 2ª fonte), público exato.
