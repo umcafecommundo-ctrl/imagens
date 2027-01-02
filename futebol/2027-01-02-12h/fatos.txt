@@ -1,0 +1,13 @@
+# Fatos do vídeo (2 fontes cada). SI = si.com/soccer/2017/10/05/ex-milan-star-kaka-reveals-he-rejected-world-record-move-manchester-city-2009 ; FFT = fourfourtwo.com/news/kaka-only-thing-separating-me-man-city-was-my-final-word ; REC = record.pt/internacional/paises/inglaterra/detalhe/kaka-esteve-proximo-de-reforcar-o-man-city-por-100-milhoes-de-libras ; JG = old.jamaica-gleaner.com/gleaner/20090120/sports/sports14.html (AP, 20/01/2009) ; ST = stabroeknews.com/2009/06/09/sports/kaka-signed-for-second-biggest-transfer-fee-ever (Reuters) ; FFT2 = fourfourtwo.com/news/its-official-kaka-joins-madrid-milan (Reuters, 09/06/2009) ; GBR = Goal BR 30/11/2017 (agenda de 2026-12-31)
+Janeiro de 2009, Kaká no Milan, proposta do Manchester City | JG (20/01/2009) + SI + FFT
+Proposta de cerca de 100 milhões de libras | SI ("£100 million") + JG ("said to be £100 million") + REC ("100 milhões de libras")
+Seria a transferência mais cara do mundo na época (recorde mundial) | SI ("world-record fee at the time") + REC ("jogador mais caro do Mundo à data") + JG ("record-breaking offer")
+O Milan aceitou a oferta | FFT ("bid ... accepted by Milan") + GBR (agenda 31/12: Milan pronto para aceitar)
+Salário "muito, muito maior" do que ganhava no Milan (sem número) | FFT ("much, much higher") + REC ("muito maior do que aquele que recebia no Milan")
+Kaká: "a única coisa entre mim e o City era a minha palavra final" | FFT ("The only thing separating City and I was my final word") + SI (mesma frase) + REC ("a minha palavra final")
+Ele recusou / ficou no Milan | SI + JG ("rejected", "staying")
+Motivo: dúvida sobre a montagem do elenco do City | SI ("uncertainty over the squad-building process") + REC ("dúvidas ... processo de construção do plantel")
+Junho de 2009 (cerca de 5 meses depois), o Milan vende o Kaká ao Real Madrid | FFT2 + ST
+Valor de cerca de 68 milhões de euros (noticiado) | ST ("around 68 million euros") + FFT2 ("around 68 million Euro") + REC ("68,5 milhões de euros")
+Segunda maior transferência da história até então | ST ("second biggest transfer fee ever", atrás do Zidane 2001) + FFT2 ("Second biggest transfer fee ever")
+NÃO usado (1 fonte só): Kaká mostrando a camisa na janela; torcida na porta do Milan.
